@@ -1,0 +1,6 @@
+{
+  "name": "Damil Pre",
+  "description": "Aplicación moderna y sencilla para gestionar préstamos de dinero con intereses mensuales, clientes y estadísticas de rendimiento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
